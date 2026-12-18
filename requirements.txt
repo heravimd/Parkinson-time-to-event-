@@ -1,0 +1,16 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.6
+scikit-survival>=0.23
+lifelines>=0.27
+shap>=0.44
+matplotlib>=3.7
+seaborn>=0.13
+joblib>=1.3
+nibabel>=5.0
+SimpleITK>=2.3
+scikit-image>=0.21
+torch>=2.0
+# PyRadiomics: the PyPI wheel does not build on recent Python versions, install from the tagged release
+pyradiomics @ git+https://github.com/AIM-Harvard/pyradiomics.git@v3.1.0
