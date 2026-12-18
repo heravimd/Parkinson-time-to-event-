@@ -117,23 +117,9 @@ python scripts/04_run_survival_analysis.py --survival $T/survival.csv --clinical
 python scripts/05_shap_interpretation.py --survival $T/survival.csv --clinical $T/clinical.csv --radiomics $O/radiomics.csv --deep $O/deep.csv --results-dir $O/survival
 ```
 
-## Notes
-
-* **Slab position.** `SLAB_CENTER = 54` reproduces the original notebooks, which centred the
-  20-slice slab on `shape[1] // 2` (109 // 2) although the slab is cut along axis 2. Check the
-  QC overlays (`--qc-dir`) to confirm that the slab covers the putamen in your images.
-* **Different segmentation settings for the two imaging pipelines.** The handcrafted
-  pipeline uses gamma 1.1 and a 5-voxel mask dilation, the deep pipeline gamma 2.0 and a
-  2-voxel dilation, as in the original work (`src/config.py`).
-* See [`CHANGES.md`](CHANGES.md) for the corrections made to the original notebooks.
-
 ## Data and acknowledgements
 
 Data used in this work were obtained from the PPMI database
 (<https://www.ppmi-info.org/access-data-specimens/download-data>), ClinicalTrials.gov
 NCT01141023. PPMI is funded by the Michael J. Fox Foundation for Parkinson's Research and
 funding partners (<https://www.ppmi-info.org/fundingpartners>).
-
-## Citation
-
-If you use this code, please cite the paper (citation details to be added on publication).
